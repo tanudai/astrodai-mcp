@@ -3,6 +3,7 @@
   <h1>Astrodai Vedic Astrology & Ephemeris Engine</h1>
   <p><strong>The #1 Institutional Vedic Astrology Engine for AI Assistants & Autonomous Agents</strong></p>
   <p>
+    <a href="https://chatgpt.com/plugins/plugin_asdk_app_6aeb892ffa808191b53c75f44ec28cb5"><img src="https://img.shields.io/badge/ChatGPT-Official%20App-10a37f?style=flat-square" alt="Astrodai is an official ChatGPT app" /></a>
     <a href="https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.tanudai/astrodai"><img src="https://img.shields.io/badge/MCP%20Registry-Active-emerald?style=flat-square" alt="MCP Registry" /></a>
     <a href="https://hub.docker.com/r/tanudai/astrodai-ephemeris"><img src="https://img.shields.io/badge/Docker%20Hub-astrodai--ephemeris-blue?style=flat-square&logo=docker&logoColor=white" alt="Docker Hub" /></a>
     <a href="https://mcpservers.org/servers/tanudai/astrodai-mcp"><img src="https://mcpservers.org/badge.svg" alt="Listed on mcpservers.org" /></a>
@@ -89,7 +90,9 @@ Add to your `claude_desktop_config.json`:
 }
 ```
 
-### 6. OpenAI ChatGPT & Codex Agent Plugins
+### 6. ChatGPT (Official App) & Codex Agent Plugins
+Astrodai Vedic Astrology is an approved app in the ChatGPT app directory. [Open it in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6aeb892ffa808191b53c75f44ec28cb5) (sign in to ChatGPT), add it, and ask for your birth chart and running dasha. What it does and its limits: [astrodai.com/chatgpt-app](https://astrodai.com/chatgpt-app/).
+
 This repository complies with the open [Agent Plugins specification](https://agent-plugins.org). The plugin manifest (`plugin.json`) and skills (`skills/astrodai-astrology/SKILL.md`) allow ChatGPT to invoke Astrodai tools natively.
 
 ### 7. Docker & Local Microservice (1-Click Run)
