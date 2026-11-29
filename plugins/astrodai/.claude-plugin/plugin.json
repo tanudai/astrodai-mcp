@@ -1,10 +1,20 @@
 {
   "name": "astrodai",
   "version": "1.6.0",
-  "description": "Free Vedic birth chart tools (rising sign, life chapters, birth-time check, panchang) from the Astrodai calculation server, plus answers from your own Astrodai Complete File.",
-  "author": { "name": "Astrodai", "url": "https://astrodai.com" },
+  "description": "Free Vedic birth chart tools (rising sign, life chapters, birth-time check, panchang), plus answers from your own Astrodai Complete File.",
+  "author": {
+    "name": "Astrodai",
+    "url": "https://astrodai.com"
+  },
   "homepage": "https://astrodai.com/ai/",
   "repository": "https://github.com/tanudai/astrodai-mcp",
-  "license": "Proprietary",
-  "keywords": ["astrology", "vedic astrology", "birth chart", "kundli", "dasha", "panchang"]
+  "license": "MIT",
+  "keywords": [
+    "astrology",
+    "vedic astrology",
+    "birth chart",
+    "kundli",
+    "dasha",
+    "panchang"
+  ]
 }

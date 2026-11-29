@@ -3,7 +3,22 @@
   "name": "astrodai",
   "displayName": "Astrodai Vedic Astrology",
   "version": "1.6.0",
-  "description": "Free Vedic birth chart tools (rising sign, life chapters, birth-time check, panchang) from the Astrodai calculation server, plus answers from your own Astrodai Complete File.",
+  "description": "Free Vedic birth chart tools (rising sign, life chapters, birth-time check, panchang), plus answers from your own Astrodai Complete File.",
+  "author": {
+    "name": "Astrodai",
+    "url": "https://astrodai.com"
+  },
+  "homepage": "https://astrodai.com/ai/",
+  "repository": "https://github.com/tanudai/astrodai-mcp",
+  "license": "MIT",
+  "keywords": [
+    "astrology",
+    "vedic-astrology",
+    "birth-chart",
+    "kundli",
+    "dasha",
+    "panchang"
+  ],
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
     "What is my rising sign and which life chapter am I in? I was born on 1990-01-02 at 10:30 in Pune, India.",
