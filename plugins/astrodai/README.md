@@ -11,10 +11,7 @@ Accurate Vedic birth chart answers inside Claude Code. Planet positions and dash
 
 ## Install
 
-```
-/plugin marketplace add tanudai/astrodai-mcp
-/plugin install astrodai@astrodai
-```
+Install **astrodai** from the Claude plugin directory. Other ways to install are on https://astrodai.com/ai/.
 
 ## Data and network use
 

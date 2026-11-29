@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "astrodai": {
-      "type": "http",
-      "url": "https://astrodai.com/mcp"
-    }
-  }
-}

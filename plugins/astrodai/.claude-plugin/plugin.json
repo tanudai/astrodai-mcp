@@ -17,5 +17,11 @@
     "dasha",
     "panchang"
   ],
-  "privacyPolicyUrl": "https://astrodai.com/legal/privacy/"
+  "privacyPolicyUrl": "https://astrodai.com/legal/privacy/",
+  "mcpServers": {
+    "astrodai": {
+      "type": "http",
+      "url": "https://astrodai.com/mcp"
+    }
+  }
 }
