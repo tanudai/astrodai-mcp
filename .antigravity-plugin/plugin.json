@@ -1,0 +1,13 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "astrodai",
+  "displayName": "Astrodai Vedic Astrology",
+  "version": "1.6.0",
+  "description": "Free Vedic birth chart tools (rising sign, life chapters, birth-time check, panchang) from the Astrodai calculation server, plus answers from your own Astrodai Complete File.",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "What is my rising sign and which life chapter am I in? I was born on 1990-01-02 at 10:30 in Pune, India.",
+    "Read my Astrodai file and tell me when my career turns.",
+    "How sensitive is my chart to my birth time?"
+  ]
+}

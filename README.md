@@ -37,10 +37,28 @@ Astrodai hosts an open, stateless, streamable HTTP Model Context Protocol (MCP) 
 * **Transport:** Streamable HTTP (JSON-RPC 2.0)
 * **Authentication:** None required for public calculation tools
 
-### 1. Claude Code CLI (1-Line Instant Setup)
-Run directly in your terminal:
+### 1. Claude Code plugin (tools + reads your Astrodai file)
+In a Claude Code session:
+```
+/plugin marketplace add tanudai/astrodai-mcp
+/plugin install astrodai@astrodai
+```
+(Claude Code 2.1.275 or later, one step: `/plugin install astrodai --marketplace tanudai/astrodai-mcp`.)
+
+You get the six chart tools, a skill that answers only from your own Astrodai Complete File, and two
+commands: `/astrodai:ask <question>` and `/astrodai:order`. Tools only, without the plugin:
 ```bash
 claude mcp add --transport http astrodai https://astrodai.com/mcp
+```
+
+### 1b. Google Antigravity plugin
+```bash
+agy plugin install https://github.com/tanudai/astrodai-mcp
+```
+This repository is an Antigravity plugin (`.antigravity-plugin/plugin.json`, `mcp_config.json`, `skills/`).
+Tools only: add to `~/.gemini/config/mcp_config.json`:
+```json
+{ "mcpServers": { "astrodai": { "serverUrl": "https://astrodai.com/mcp" } } }
 ```
 
 ### 2. Cursor IDE
@@ -116,6 +134,14 @@ curl -X POST http://localhost:8080/mcp -H "Content-Type: application/json" -d '{
 
 | Tool | Parameters | Description |
 | :--- | :--- | :--- |
+| `find_birthplace` | `place` | Looks up a town in the atlas; returns up to 5 candidates with a `place_token` for the other tools. |
+| `chart_overview` | `birth_date`, `birth_time`, `place_token` | Rising sign, Moon sign and nakshatra, Sun sign, and the running life chapter and sub-chapter. |
+| `current_chapter` | `birth_date`, `birth_time`, `place_token` | The running mahadasha and antardasha, what they touch, and when the next sub-chapter starts. |
+| `life_area` | `birth_date`, `birth_time`, `place_token`, `area` | One life area: its main house, sign and strength. |
+| `birth_time_check` | `birth_date`, `birth_time`, `place_token` | Minutes of birth-time error before the rising sign, Moon pada, D9 or D10 rising sign changes. |
+| `panchang` | `date`, `place_token`, `time` (optional) | Tithi, paksha, nakshatra, yoga and karana. |
+
+--- | :--- | :--- |
 | `birth_time_check` | `birthDate`, `birthTime`, `birthPlace` | Calculates how many minutes birth time can vary before the rising sign (Lagna) shifts. |
 | `chart_overview` | `birthDate`, `birthTime`, `birthPlace` | Returns the true sidereal Lagna, Moon sign & Nakshatra, Sun sign, and active Vimshottari Mahadasha/Antardasha. |
 | `life_area` | `area`, `birthDate`, `birthTime`, `birthPlace` | Deep analytical extraction for `career`, `marriage`, `wealth`, or `karmic` domains. |

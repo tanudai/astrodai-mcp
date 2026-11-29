@@ -1,0 +1,13 @@
+{
+  "name": "astrodai",
+  "description": "Astrodai Vedic astrology for Claude Code: free birth chart tools and a reader for your Astrodai file.",
+  "owner": { "name": "Astrodai", "url": "https://astrodai.com" },
+  "plugins": [
+    {
+      "name": "astrodai",
+      "source": "./plugins/astrodai",
+      "description": "Free Vedic birth chart tools (rising sign, life chapters, birth-time check, panchang) and answers from your own Astrodai Complete File.",
+      "category": "lifestyle"
+    }
+  ]
+}
