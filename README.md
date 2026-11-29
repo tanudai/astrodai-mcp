@@ -51,6 +51,12 @@ commands: `/astrodai:ask <question>` and `/astrodai:order`. Tools only, without 
 claude mcp add --transport http astrodai https://astrodai.com/mcp
 ```
 
+### 1a. Gemini CLI extension
+```bash
+gemini extensions install https://github.com/tanudai/astrodai-mcp
+```
+Adds the six chart tools and both skills (chart tools, and answers from your own Astrodai file).
+
 ### 1b. Google Antigravity plugin
 ```bash
 agy plugin install https://github.com/tanudai/astrodai-mcp

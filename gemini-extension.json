@@ -1,0 +1,11 @@
+{
+  "name": "astrodai",
+  "version": "1.6.0",
+  "description": "The most accurate Vedic astrology reading tool, and an advanced astrologer that reads your own Astrodai file.",
+  "mcpServers": {
+    "astrodai": {
+      "httpUrl": "https://astrodai.com/mcp"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
