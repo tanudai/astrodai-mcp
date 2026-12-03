@@ -52,6 +52,34 @@ your Astrodai file. Skill file: [`skills/planet-council/SKILL.md`](skills/planet
 
 ---
 
+## Plan skills (free): a planning session for each part of life
+
+Ten skills that run every relevant astrology method for one area of life (Vedic houses, divisional charts
+and dasha timing, Jaimini, KP, Western transits, numerology), explain each method in plain words, ask one
+question at a time, and end with a dated plan and this month's quests.
+
+| Skill | For |
+|---|---|
+| `plan-life` | The whole year: what to focus on |
+| `plan-love` | Dating, relationships, marriage timing |
+| `plan-career` | Direction, job moves, own business |
+| `plan-wealth` | Income, savings, money timing |
+| `plan-home` | Buying, renting, moving house |
+| `plan-family` | Children and parents |
+| `plan-learning` | Study, exams, courses |
+| `plan-abroad` | Travel, study or settle abroad |
+| `plan-purpose` | Meaning and practice |
+| `plan-health` | Energy, routines, rest and stress (wellbeing only, with a disclaimer; not medical advice) |
+
+```bash
+npx skills add tanudai/astrodai-mcp --skill plan-love      # or any plan-*; omit --skill for all
+```
+Then ask: *"Plan my love life"* or *"Plan my career for the next 12 months."* Works on the free chart tools;
+with your Astrodai file it uses every divisional chart and dated chapter. Shared method library:
+`skills/plan-*/references/methods.md`.
+
+---
+
 ## Quickstart: Connect Any AI Assistant in 30 Seconds
 
 Astrodai hosts an open, stateless, streamable HTTP Model Context Protocol (MCP) server:
