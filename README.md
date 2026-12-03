@@ -32,10 +32,12 @@ Standard Large Language Models (LLMs) excel at natural language reasoning but **
 
 ## Planet Council (free skill)
 
-Bring a decision. The planets of your own birth chart debate it in three rounds, each speaking from
-where it sits in *your* chart, then the lord of your running life chapter gives the verdict and the
-timing. Free: it runs on the free Astrodai chart tools, no sign-up. With your Astrodai file it uses
-every house, strength and dated chapter.
+Bring a decision. The nine planets of your own birth chart debate it, each speaking from its full
+identity in *your* chart (sign, nakshatra, dignity, strength, state, yogas, divisional charts, and its
+dasha role and transit on the day you decide). A moderator cross-examines them and writes the ruling.
+Free: it runs on the free Astrodai chart tools, no sign-up. With your Astrodai file every planet brings
+its whole card and the votes are **weighted** by strength, relevance to your decision and timing, with
+the raw and weighted tallies shown side by side.
 
 Install in any agent that supports Agent Skills (Claude Code, Codex, Cursor, Gemini CLI and more):
 ```bash
@@ -44,7 +46,10 @@ npx skills add tanudai/astrodai-mcp --skill planet-council
 Then ask: *"Run a planet council: should I stay in my job or start my own business?"*
 **Deep mode** (agents that can start subagents, such as Claude Code): *"Run a deep planet council"*. Each
 planet becomes its own agent and forms its view independently, and a moderator cross-examines the weakest
-arguments, puts a compromise to the vote and writes the final ruling.
+arguments, puts a compromise to the vote and writes the final ruling. v2 adds an open-floor round
+(planets answer each other; planets active in your current period speak twice), optional memories of
+your past life events, interviews with any planet after the ruling, and a council memory file so the
+next council builds on earlier rulings.
 In Claude Code with the plugin below: `/astrodai:council stay in my job or start my own business`.
 
 It needs the free chart tools (`claude mcp add --transport http astrodai https://astrodai.com/mcp`) or
