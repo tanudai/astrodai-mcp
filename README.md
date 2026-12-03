@@ -42,6 +42,9 @@ Install in any agent that supports Agent Skills (Claude Code, Codex, Cursor, Gem
 npx skills add tanudai/astrodai-mcp --skill planet-council
 ```
 Then ask: *"Run a planet council: should I stay in my job or start my own business?"*
+**Deep mode** (agents that can start subagents, such as Claude Code): *"Run a deep planet council"*. Each
+planet becomes its own agent and forms its view independently, and a moderator cross-examines the weakest
+arguments, puts a compromise to the vote and writes the final ruling.
 In Claude Code with the plugin below: `/astrodai:council stay in my job or start my own business`.
 
 It needs the free chart tools (`claude mcp add --transport http astrodai https://astrodai.com/mcp`) or

@@ -2,7 +2,7 @@
 name: planet-council
 description: "Planet Council: the planets of a person's own Vedic birth chart debate a real decision (job A or B, move abroad, start a business, stay or leave) in three rounds, then a chair sums up with the timing of their running life chapter. Use when someone asks for a planet council, asks their chart to help decide between options, or wants to 'simulate' a decision with their birth chart. Works from an Astrodai file, the free Astrodai chart tools, or a chart the person pastes."
 metadata:
-  version: 1.0.0
+  version: 1.1.0
   author: Astrodai
   website: https://astrodai.com/ai/
   license: MIT
@@ -81,9 +81,39 @@ action. Keep it sharp and specific to the chart. Six to ten short turns.
 **Round 3: The vote.** Every seated planet votes for one option with a confidence (low, medium, high)
 and a five-to-ten-word reason.
 
-If your environment can run subagents, you may give each speaking planet its own subagent with only
-its placement and the decision, so the positions are formed independently; then run rounds 2 and 3
-together. Otherwise play all voices yourself, keeping them distinct.
+Play all voices yourself, keeping them distinct, unless you can run Deep mode (next section).
+
+## 4b. Deep mode: one agent per planet, plus a moderator
+
+Use this when your environment can start subagents (for example Claude Code's Agent tool) and the
+person wants the full council, or asks for "deep mode", "separate agents" or a "moderator". One voice
+playing nine planets tends to agree with itself; separate agents disagree for real and change their
+minds only under pressure.
+
+1. **Round 1, independent.** Start one subagent per planet (nine), in parallel. Each gets only: the
+   person and decision, *its own* placement facts from the chart source (sign, degree, house, houses
+   ruled, conjunctions, strength, divisional positions, dates it rules), its personality line from
+   the table above, and the rule "no tools, no facts beyond these". Each returns a two-to-four-
+   sentence opening that backs one option and cites its placement. Do not show any planet the others'
+   openings yet.
+2. **Moderator.** Start one moderator subagent: neutral, sharp, fair. Give it the decision, a short
+   fact sheet of the whole chart, the timing, and all nine openings. It returns (a) the split and the
+   real crux in three to five sentences, (b) exactly four cross-examination questions, each to one
+   named planet, aimed at the weakest point of its argument, and (c) one final vote question,
+   usually a concrete compromise option built from the openings.
+3. **Round 2, cross-examination and vote.** Continue each planet's own subagent (so it keeps its
+   character). Send every planet the round 1 result in brief, the moderator's crux and the
+   compromise option; send the four questioned planets their question. Each replies with its answer
+   (two or three sentences, one sharp line at an opponent allowed) and a vote with confidence and
+   one condition it insists on.
+4. **Final report.** Continue the moderator with all answers and votes. It writes: how the debate
+   moved, the vote table, the decision as a short rulebook merged from the conditions, the timing,
+   what would reopen the debate, and next three steps. Any number the person must choose (a budget,
+   a sales target) stays a blank for them to fill in, never invented.
+5. Present the moderator's report, then the two or three most telling lines from the debate. The
+   chair's timing rules from section 5 still apply.
+
+If subagents are not available, say so in one line and run the single-voice council.
 
 ## 5. The chair's verdict
 
