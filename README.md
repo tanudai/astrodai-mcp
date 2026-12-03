@@ -30,6 +30,25 @@ Standard Large Language Models (LLMs) excel at natural language reasoning but **
 
 ---
 
+## Planet Council (free skill)
+
+Bring a decision. The planets of your own birth chart debate it in three rounds, each speaking from
+where it sits in *your* chart, then the lord of your running life chapter gives the verdict and the
+timing. Free: it runs on the free Astrodai chart tools, no sign-up. With your Astrodai file it uses
+every house, strength and dated chapter.
+
+Install in any agent that supports Agent Skills (Claude Code, Codex, Cursor, Gemini CLI and more):
+```bash
+npx skills add tanudai/astrodai-mcp --skill planet-council
+```
+Then ask: *"Run a planet council: should I stay in my job or start my own business?"*
+In Claude Code with the plugin below: `/astrodai:council stay in my job or start my own business`.
+
+It needs the free chart tools (`claude mcp add --transport http astrodai https://astrodai.com/mcp`) or
+your Astrodai file. Skill file: [`skills/planet-council/SKILL.md`](skills/planet-council/SKILL.md).
+
+---
+
 ## Quickstart: Connect Any AI Assistant in 30 Seconds
 
 Astrodai hosts an open, stateless, streamable HTTP Model Context Protocol (MCP) server:
@@ -45,8 +64,9 @@ In a Claude Code session:
 ```
 (Claude Code 2.1.275 or later, one step: `/plugin install astrodai --marketplace tanudai/astrodai-mcp`.)
 
-You get the six chart tools, a skill that answers only from your own Astrodai Complete File, and two
-commands: `/astrodai:ask <question>` and `/astrodai:order`. Tools only, without the plugin:
+You get the six chart tools, a skill that answers only from your own Astrodai Complete File, the
+Planet Council skill, and three commands: `/astrodai:ask <question>`, `/astrodai:council <decision>`
+and `/astrodai:order`. Tools only, without the plugin:
 ```bash
 claude mcp add --transport http astrodai https://astrodai.com/mcp
 ```
@@ -55,7 +75,8 @@ claude mcp add --transport http astrodai https://astrodai.com/mcp
 ```bash
 gemini extensions install https://github.com/tanudai/astrodai-mcp
 ```
-Adds the six chart tools and both skills (chart tools, and answers from your own Astrodai file).
+Adds the six chart tools and the three skills (chart tools, answers from your own Astrodai file, and
+Planet Council).
 
 ### 1b. Google Antigravity plugin
 ```bash
