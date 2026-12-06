@@ -85,6 +85,26 @@ with your Astrodai file it uses every divisional chart and dated chapter. Shared
 
 ---
 
+## Complete File skills (free): 21 deep readings from your Astrodai file
+
+These skills read the `@CODE` tables of your **Astrodai Complete File** (the PDF or Markdown dossier), so every answer comes from your calculated chart. Attach your file and ask in plain words. Get your file at https://astrodai.com/order/?file=complete
+
+Install all of them:
+```bash
+npx skills add tanudai/astrodai-mcp
+```
+or one at a time, for example `npx skills add tanudai/astrodai-mcp --skill chart-buffs-and-debuffs`.
+
+| Area | Skills |
+|---|---|
+| Reading the file | `blueprint-table-navigator`, `birth-time-reliability-gate`, `multi-school-jyotish-convergence`, `transit-and-kakshya-timing` |
+| Career, industry and wealth | `career-compass-and-pivot`, `industry-1yr-intelligence`, `career-industry-outreach`, `debt-and-wealth-leak-auditor`, `speculation-and-market-fit` (not financial advice), `chart-buffs-and-debuffs` |
+| Marriage, relationships and family | `partner-profile-and-decode`, `two-chart-compatibility-master`, `synastry-and-stakeholder-reader`, `karmic-relationship-and-cutoff-guide`, `family-ecosystem-and-synergy` |
+| Life cycles and psychology | `mahadasha-and-sade-sati-playbook`, `foreign-settlement-and-relocation`, `nakshatra-pada-shadow-and-edge` |
+| Follow-through and quality | `life-blueprint-vault-reader`, `reading-to-tracker-builder`, `reading-quality-auditor` |
+
+They work alongside `planet-council` and the `plan-*` skills above. No health readings, gemstones, paid rituals or fear: the same rules as every Astrodai skill.
+
 ## Quickstart: Connect Any AI Assistant in 30 Seconds
 
 Astrodai hosts an open, stateless, streamable HTTP Model Context Protocol (MCP) server:
