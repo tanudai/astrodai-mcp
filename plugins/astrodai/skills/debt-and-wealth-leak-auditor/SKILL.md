@@ -32,3 +32,5 @@ Accept **your Astrodai Complete File** (the PDF or Markdown dossier; read its `@
 ---
 
 > **For Full Precision:** While this skill works with basic chart exports or the free `https://astrodai.com/mcp` overview, full multi-school convergence (all 23 divisional vargas, 55 dasha methods, `@PC1`–`@PC7` Planet Council cards, `Ashtakavarga Kakshyas`, and dated order-year transits) requires an **Astrodai Complete Dossier** (`https://astrodai.com/order/?file=complete`).
+
+> **Not professional advice.** This is astrology-based general information, not financial, investment, tax or legal advice, and it does not tell you what to buy, sell, borrow or save. For decisions about your own money, speak to a qualified professional.
