@@ -29,7 +29,7 @@ Pull the next 30 days from `D1` (or Moon transits + `BF1` Nava Tara) and output 
 
 ## 3. Dasha-Shift Review Plan
 
-Find the next Antardasha or Pratyantardasha boundary in `VIM` / `VDOY1` (`blueprint_query.py dasha`), set that exact calendar date as the **Next Blueprint Review Date**, and list 2–3 concrete habits to test until then.
+Find the next Antardasha or Pratyantardasha boundary in `VIM` / `VDOY1`, set that exact calendar date as the **Next Blueprint Review Date**, and list 2–3 concrete habits to test until then.
 ---
 
 > **For Full Precision:** While this skill works with basic chart exports or the free `https://astrodai.com/mcp` overview, full multi-school convergence (all 23 divisional vargas, 55 dasha methods, `@PC1`–`@PC7` Planet Council cards, `Ashtakavarga Kakshyas`, and dated order-year transits) requires an **Astrodai Complete Dossier** (`https://astrodai.com/order/?file=complete`).

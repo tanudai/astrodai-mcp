@@ -5,7 +5,7 @@ description: Turn chart-aligned career positioning (Arudha Lagna, AmK, D-10) and
 
 # Chart-Aligned Industry Outreach
 
-Converts **Chart Strengths** (`career-compass-and-pivot`) + **1-Year Market Hooks** (`industry-1yr-intelligence`) into concrete outreach without sounding generic or desperate.
+Converts **Chart Strengths** (`career-compass-and-pivot`) + **real market hooks the user supplies or you find with their approved web search** into concrete outreach without sounding generic or desperate.
 
 ## 1. Align Positioning to `AL` & `D-10` (`li-profile`)
 
@@ -14,12 +14,12 @@ Converts **Chart Strengths** (`career-compass-and-pivot`) + **1-Year Market Hook
 
 ## 2. Publish Warmup Proof (`li-post`)
 
-1. Pick 1–2 sharp, verified findings from `industry-1yr-intelligence` that match the user's `AmK`/10th-lord edge.
+1. Pick 1–2 sharp, verified findings about the target industry that match the user's `AmK`/10th-lord edge.
 2. Invoke `li-post` (which runs `/li-human`) to draft a 900–1,300 char post with 3 hook options. Never publish without explicit user approval.
 
 ## 3. Targeted Outreach (`li-dm` primary, `cold-email` fallback)
 
-- **LinkedIn (`li-dm`):** Anchor every invite (<200 chars, no ask) and follow-up DM on a real hook from `industry-1yr-intelligence` (a hiring signal, product launch, or recent post). Lead with a useful benchmark/insight, then 1 small ask.
+- **LinkedIn (`li-dm`):** Anchor every invite (<200 chars, no ask) and follow-up DM on a real hook (a hiring signal, product launch, or recent post). Lead with a useful benchmark/insight, then 1 small ask.
 - **Non-LinkedIn (`cold-email`):** Use when targets are founders/operators reachable via email; keep the same hook-first, value-first structure.
 
 ## 4. Timing Gate (`transit-and-kakshya-timing`)

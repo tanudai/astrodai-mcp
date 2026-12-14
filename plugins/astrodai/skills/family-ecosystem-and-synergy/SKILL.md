@@ -11,7 +11,7 @@ Reading 3–6 family or co-founder charts in one chat fails when full 1M-word Co
 
 Never paste or upload 3+ full `@CODE` Complete Dossiers into a single standard chat. Instead:
 
-1. **Extract a 1-Page Chart Card per person** (in separate chats or via `blueprint_query.py`), strictly namespaced as `[Self: CODE]`, `[Partner: CODE]`, `[Father: CODE]`, `[Mother: CODE]`, `[Sibling: CODE]`, `[Child: CODE]`, or `[Co-Founder: CODE]`.
+1. **Extract a 1-Page Chart Card per person** (in separate chats), strictly namespaced as `[Self: CODE]`, `[Partner: CODE]`, `[Father: CODE]`, `[Mother: CODE]`, `[Sibling: CODE]`, `[Child: CODE]`, or `[Co-Founder: CODE]`.
 2. Each 1-Page Card must capture only:
    - **Birth-Time Gate (`@BD1`):** Lagna degree & reliability tier.
    - **Core Placement (`@LBI1`):** Lagna, Moon sign/nakshatra, Sun, Atmakaraka (`AK`), Amatyakaraka (`AmK`), Darakaraka (`DK`).

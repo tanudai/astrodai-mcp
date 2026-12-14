@@ -15,13 +15,8 @@ Query `BD1` for the file's date coverage.
 
 ## 2. Extract Active Periods & Transits
 
-```bash
-# Active Vimshottari MD / AD / PD on a specific date
-python3 .agents/skills/blueprint-table-navigator/scripts/blueprint_query.py dasha <blueprint_file> --date YYYY-MM-DD
-
-# Pull Ashtakavarga, ingresses, monthly/daily transits, and Chakras
-python3 .agents/skills/blueprint-table-navigator/scripts/blueprint_query.py query <blueprint_file> --tables CC18 PE1 M1 D1 AR1 C1 BF1
-```
+- **Active Vimshottari MD / AD / PD on a date:** read the `VIM` rows and pick the period whose start and end dates contain that date.
+- **Ashtakavarga, ingresses, monthly/daily transits, Chakras:** read only the `CC18`, `PE1`, `M1`, `D1`, `AR1`, `C1` and `BF1` rows.
 
 ## 3. Four-Layer Timing Filter
 

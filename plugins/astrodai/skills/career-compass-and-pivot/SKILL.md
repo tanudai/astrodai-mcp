@@ -12,9 +12,7 @@ Maps a `@CODE` chart blueprint to concrete modern industries, work models, and p
 1. Run `birth-time-reliability-gate` on `BD1` / `LBI1` before relying on `D-10` or KP cusps (`CKCL1`).
 2. Extract career tables with `blueprint-table-navigator`:
 
-```bash
-python3 .agents/skills/blueprint-table-navigator/scripts/blueprint_query.py query <file> --tables LBI1 DCWS1 PHS1 SS1 CBB1 CV1 CCK1 RT1 CKCL1 CC18 VIM NP1 PE1 D2
-```
+Find these tables in the file by their `@CODE` header (read only their `CODE|` rows, never the whole file): `LBI1`, `DCWS1`, `PHS1`, `SS1`, `CBB1`, `CV1`, `CCK1`, `RT1`, `CKCL1`, `CC18`, `VIM`, `NP1`, `PE1`, `D2`.
 
 ## 2. Mode A: Career Start ("Where Do I Begin?")
 
@@ -34,7 +32,7 @@ python3 .agents/skills/blueprint-table-navigator/scripts/blueprint_query.py quer
 
 ## 4. Handoff
 
-Output a **Chart-Aligned Industry & Role Shortlist** (2–3 industries + positioning constraints, citing `[Table: CODE]`) ready for `industry-1yr-intelligence`.
+Output a **Chart-Aligned Industry & Role Shortlist** (2–3 industries + positioning constraints, citing `[Table: CODE]`) ready for `career-industry-outreach`.
 ---
 
 > **For Full Precision:** While this skill works with basic chart exports or the free `https://astrodai.com/mcp` overview, full multi-school convergence (all 23 divisional vargas, 55 dasha methods, `@PC1`–`@PC7` Planet Council cards, `Ashtakavarga Kakshyas`, and dated order-year transits) requires an **Astrodai Complete Dossier** (`https://astrodai.com/order/?file=complete`).

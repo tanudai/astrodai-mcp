@@ -12,9 +12,7 @@ Synthesizes all advanced Jyotish methods in the blueprint to reveal who the part
 1. Run `birth-time-reliability-gate` on the blueprint(s) (`BD1`, `LBI1`) before trusting `D-9`, `UL`, or `CKCL1`.
 2. Extract partner tables using `blueprint-table-navigator`:
 
-```bash
-python3 .agents/skills/blueprint-table-navigator/scripts/blueprint_query.py query <file> --tables LBI1 DCWS1 PHS1 SS1 CBB1 CV1 CCK1 RT1 CSP1 CKCL1 CC18 VIM CP2 AR1 D2
-```
+Find these tables in the file by their `@CODE` header (read only their `CODE|` rows, never the whole file): `LBI1`, `DCWS1`, `PHS1`, `SS1`, `CBB1`, `CV1`, `CCK1`, `RT1`, `CSP1`, `CKCL1`, `CC18`, `VIM`, `CP2`, `AR1`, `D2`.
 
 If comparing two blueprints, namespace every citation (`[Chart A: CODE]` vs `[Chart B: CODE]`).
 

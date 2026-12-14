@@ -9,9 +9,7 @@ Grounds painful, repetitive relationship cycles in `@CODE` mechanics plus real-w
 
 ## 1. Extract Karmic & Self-Pattern Tables
 
-```bash
-python3 .agents/skills/blueprint-table-navigator/scripts/blueprint_query.py query <file> --tables LBI1 CEL1 DCWS1 SS1 CBB1 CA1 CCK1 RT1 BF1 VIM PE1 D2
-```
+Find these tables in the file by their `@CODE` header (read only their `CODE|` rows, never the whole file): `LBI1`, `CEL1`, `DCWS1`, `SS1`, `CBB1`, `CA1`, `CCK1`, `RT1`, `BF1`, `VIM`, `PE1`, `D2`.
 
 (If 2 blueprints exist, also run `two-chart-compatibility-master` and namespace `[Chart A: CODE]` / `[Chart B: CODE]`.)
 

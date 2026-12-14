@@ -11,9 +11,7 @@ Goes far beyond surface Ashtakoota/Guna Milan by testing emotional regulation, s
 
 1. Run `birth-time-reliability-gate` on **Chart A** and **Chart B** independently (`BD1`, `LBI1`).
 2. Extract tables from both files with `blueprint-table-navigator`:
-   ```bash
-   python3 .agents/skills/blueprint-table-navigator/scripts/blueprint_query.py query <file> --tables BD1 LBI1 DCWS1 SS1 CBB1 CV1 CCK1 RT1 CC18 BF1 VIM PE1 D2
-   ```
+   Find these tables in the file by their `@CODE` header (read only their `CODE|` rows, never the whole file): `BD1`, `LBI1`, `DCWS1`, `SS1`, `CBB1`, `CV1`, `CCK1`, `RT1`, `CC18`, `BF1`, `VIM`, `PE1`, `D2`. Do this for each chart.
 3. **Strict Rule:** Namespace every citation as `[Chart A: CODE]` or `[Chart B: CODE]` so charts never bleed together.
 
 ## 2. The 7-Layer Compatibility Matrix
