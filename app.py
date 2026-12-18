@@ -33,7 +33,7 @@ class AstrodaiProxyHandler(BaseHTTPRequestHandler):
                 "name": "Astrodai Vedic Ephemeris Engine",
                 "version": "1.5.0",
                 "documentation": "https://astrodai.com/mcp",
-                "calculators": "https://astrodai.com/calculator",
+                "calculators": "https://astrodai.com/calculator/",
                 "order_dossier": "https://astrodai.com/your-file/"
             }
             self.wfile.write(json.dumps(resp, indent=2).encode("utf-8"))
